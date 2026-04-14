@@ -1,0 +1,4 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/thead/thead_c9xx_tlb_trap_handler.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/platform/generic/thead/thead_c9xx_tlb_trap_handler.S \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h

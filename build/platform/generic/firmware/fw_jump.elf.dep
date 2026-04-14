@@ -1,0 +1,5 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/firmware/fw_jump.elf.ld: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/firmware/fw_jump.elf.ldS \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/firmware/fw_base.ldS

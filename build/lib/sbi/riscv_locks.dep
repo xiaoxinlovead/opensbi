@@ -1,0 +1,7 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/lib/sbi/riscv_locks.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/sbi/riscv_locks.c \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_barrier.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_locks.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_types.h

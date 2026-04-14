@@ -1,0 +1,15 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/lib/sbi/sbi_ecall_time.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/sbi/sbi_ecall_time.c \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_error.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_ecall_interface.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_types.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_ecall.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_list.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_trap.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_encoding.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_const.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_scratch.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_asm.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_timer.h

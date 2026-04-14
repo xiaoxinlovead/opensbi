@@ -1,0 +1,6 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/firmware/payloads/test_head.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/firmware/payloads/test_head.S \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_encoding.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_const.h

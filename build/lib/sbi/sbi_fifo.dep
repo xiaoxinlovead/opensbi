@@ -1,0 +1,10 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/lib/sbi/sbi_fifo.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/sbi/sbi_fifo.c \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_locks.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_types.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_error.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_ecall_interface.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_fifo.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_string.h

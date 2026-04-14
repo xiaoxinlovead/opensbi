@@ -1,0 +1,9 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/lib/utils/serial/gaisler-uart.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/serial/gaisler-uart.c \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_io.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_barrier.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_types.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_console.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi_utils/serial/gaisler-uart.h

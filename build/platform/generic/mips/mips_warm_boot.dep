@@ -1,0 +1,4 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/mips/mips_warm_boot.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/platform/generic/mips/mips_warm_boot.S \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h

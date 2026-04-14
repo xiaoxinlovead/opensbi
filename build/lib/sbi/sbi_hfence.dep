@@ -1,0 +1,4 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/lib/sbi/sbi_hfence.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/sbi/sbi_hfence.S \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h

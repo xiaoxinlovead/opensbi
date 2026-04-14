@@ -1,0 +1,32 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/lib/utils/suspend/fdt_suspend_rpmi.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/suspend/fdt_suspend_rpmi.c \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/libfdt.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/libfdt_env.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_string.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_types.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_byteorder.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/fdt.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_system.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_list.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_asm.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_encoding.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_const.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi_utils/fdt/fdt_driver.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi_utils/fdt/fdt_helper.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_domain.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_locks.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_hartmask.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_bitmap.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_bitops.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_scratch.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_domain_context.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_domain_data.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi_utils/mailbox/fdt_mailbox.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi_utils/mailbox/mailbox.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/riscv_atomic.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi_utils/mailbox/rpmi_mailbox.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_error.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_ecall_interface.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi_utils/mailbox/rpmi_msgprot.h

@@ -1,0 +1,4 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/firmware/payloads/test.elf.ld: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/firmware/payloads/test.elf.ldS \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h

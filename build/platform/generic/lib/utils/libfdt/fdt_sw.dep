@@ -1,0 +1,12 @@
+/home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/lib/utils/libfdt/fdt_sw.o: \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/fdt_sw.c \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_visibility.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/build/platform/generic/kconfig/autoconf.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/libfdt_env.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_string.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_types.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/include/sbi/sbi_byteorder.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/fdt.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/libfdt.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/libfdt_env.h \
+ /home/yangxin/xiangshan-opensbi-linuxkernel/opensbi/lib/utils/libfdt/libfdt_internal.h
